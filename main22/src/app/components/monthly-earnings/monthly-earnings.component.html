@@ -1,0 +1,26 @@
+<mat-card class="cardWithShadow overflow-hidden mb-0!">
+  <mat-card-header class="flex justify-between items-center">
+    <mat-card-title>Monthly Earnings</mat-card-title>
+    <div>
+      <button class="bg-secondary rounded-full flex items-center justify-center size-12!">
+        <tabler-icon icon="currency-dollar" class="text-white flex"></tabler-icon>
+      </button>
+    </div>
+  </mat-card-header>
+  <mat-card-content>
+    <h4 class="text-xl">$6,820</h4>
+    <div class="flex items-center mt-2.5">
+      <button class="bg-light-error rounded-full flex items-center justify-center text-error size-5.5!">
+        <tabler-icon icon="arrow-down-right" class="size-4! flex!"></tabler-icon>
+      </button>
+      <div class="text-sm font-semibold ml-3">+9%</div>
+      <div class="text-sm font-normal ml-1 text-muted">last year</div>
+    </div>
+  </mat-card-content>
+
+  <!-- ---------------------------- -->
+  <!-- charts here -->
+  <!-- ---------------------------- -->
+  <apx-chart [series]="monthlyChart.series" [chart]="monthlyChart.chart" [stroke]="monthlyChart.stroke"
+    [tooltip]="monthlyChart.tooltip" [fill]="monthlyChart.fill"></apx-chart>
+</mat-card>

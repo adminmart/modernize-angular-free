@@ -1,0 +1,44 @@
+<mat-card class="cardWithShadow">
+  <mat-card-header>
+    <mat-card-title>Yearly Breakup</mat-card-title>
+  </mat-card-header>
+  <mat-card-content>
+    <div class="grid grid-cols-12 gap-6 items-center">
+      <div class="col-span-7">
+        <h4 class="text-xl">$36,358</h4>
+        <div class="flex items-center mt-4">
+          <button
+            class="bg-light-success rounded-full text-success shadow-none size-5.5! flex items-center justify-center">
+            <tabler-icon icon="arrow-up-left" class="size-4! flex!"></tabler-icon>
+          </button>
+          <div class="text-sm font-semibold ml-3">+9%</div>
+          <div class="text-sm font-normal ml-1 text-muted">last year</div>
+        </div>
+
+        <div class="flex items-center mt-5">
+          <div class="flex items-center">
+            <tabler-icon icon="circle-filled" class="text-primary size-2.5! flex!"></tabler-icon>
+            <div class="text-xs font-normal ms-2 text-muted">2024</div>
+          </div>
+          <div class="flex items-center ml-4">
+            <tabler-icon icon="circle-filled" class="text-light-primary size-2.5! flex!"></tabler-icon>
+            <div class="text-xs font-normal ms-2 text-muted">2025</div>
+          </div>
+          <div class="flex items-center ml-4">
+            <tabler-icon icon="circle-filled" class="text-secondary size-2.5! flex!"></tabler-icon>
+            <div class="text-xs font-normal ms-2 text-muted">2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-span-5">
+        <!-- ---------------------------- -->
+        <!-- charts here -->
+        <!-- ---------------------------- -->
+        <apx-chart [series]="yearlyChart.series" [dataLabels]="yearlyChart.dataLabels" [chart]="yearlyChart.chart"
+          [legend]="yearlyChart.legend" [colors]="yearlyChart.colors" [stroke]="yearlyChart.stroke"
+          [tooltip]="yearlyChart.tooltip" [plotOptions]="yearlyChart.plotOptions"
+          [responsive]="yearlyChart.responsive"></apx-chart>
+      </div>
+    </div>
+  </mat-card-content>
+</mat-card>
